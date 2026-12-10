@@ -9,14 +9,7 @@ Use two pointers:
 -left start from the beginning of the string.
 -right starts from the end of the string.
 
-Skip all non-alphanumeric characters from both sides.
-Convert character to lowercase before comparing.
 
-If any pair of characters does not match,
-return false.
-
-If all character match until the pointers meet,
-return true.
 
 Time Complexity: O(n)
 Space Complexity:O(1)
